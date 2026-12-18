@@ -1,0 +1,10 @@
+Row,Column B,Formula
+1,Values,
+2,10,
+3,,
+4,0,
+5,20,
+6,N/A,
+7,Average,=AVERAGE(B2:B6)
+8,Count,=COUNT(B2:B6)
+9,CountA,=COUNTA(B2:B6)
