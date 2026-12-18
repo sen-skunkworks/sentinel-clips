@@ -1,0 +1,9 @@
+Category,Type,Amount / Formula
+Income,Income,3200
+Rent,Expense,1200
+Groceries,Expense,450
+Utilities,Expense,180
+Transport,Expense,150
+Subscriptions,Expense,60
+Total Expenses,Summary,=SUM(C2:C7)
+Remaining Money,Summary,=C2-C8
