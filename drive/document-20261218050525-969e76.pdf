@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 2400 >>
+stream
+BT /F1 11 Tf 48 744 Td 14 TL (Guía para Crear tu Hoja de Control de Gastos Mensuales con Gráfico y Resumen en PDF) Tj T* () Tj T* () Tj T* () Tj T* (Para llevar un control efectivo de tus finanzas personales y poder exportar tus resultados de) Tj T* (forma profesional, utilizaremos una hoja de cálculo digital \(compatible con Microsoft Excel y) Tj T* (Google Sheets\). Sigue los pasos a continuación para estructurar tu documento desde cero.) Tj T* () Tj T* (Abre un nuevo libro de cálculo y nómbralo "Control de Gastos Mensuales". En la primera) Tj T* (pestaña, crea una tabla principal en la parte superior con las siguientes columnas: Fecha,) Tj T* (Categoría, Descripción, Método de Pago y Monto. Esta será tu base de datos donde registrarás) Tj T* (cada movimiento diario. Las categorías recomendadas pueden ser: Vivienda, Alimentación,) Tj T* (Transporte, Ocio, Servicios y Ahorro.) Tj T* () Tj T* (A un costado de tu tabla de registros, o en una sección superior fija, diseña un "Resumen) Tj T* (Mensual". Utiliza fórmulas automáticas para obtener una visión general rápida. Necesitarás) Tj T* (celdas para calcular el Total de Ingresos, el Total de Gastos y el Balance Neto \(Ingresos) Tj T* (menos Gastos\). Debajo, crea una mini tabla con cada categoría y aplica la fórmula SUMAR.SI) Tj T* (para que los gastos se sumen automáticamente según su tipo.) Tj T* () Tj T* (Para visualizar mejor a dónde va tu dinero, selecciona la tabla resumen de categorías y añade) Tj T* (un gráfico circular o de pastel. Este gráfico se actualizará en tiempo real cada vez que) Tj T* (añadas un nuevo gasto en la tabla principal, permitiéndote identificar de un solo vistazo qué) Tj T* (categoría consume la mayor parte de tu presupuesto.) Tj T* () Tj T* (Una vez que tengas todo diseñado y con un mes de prueba registrado, es momento de generar tu) Tj T* (documento en PDF. Si usas Microsoft Excel, ve a Archivo, selecciona Guardar como, elige PDF y) Tj T* (en las opciones de publicación marca "Área de impresión" seleccionando únicamente tu resumen) Tj T* (y tu gráfico. Si usas Google Sheets, ve a Archivo, Descargar y selecciona Documento PDF. En) Tj T* (la configuración de exportación, ajusta la escala a "Ajustar a la página" para que el resumen) Tj T* (y el gráfico queden perfectamente encuadrados en una sola hoja vertical u horizontal, lista) Tj T* (para imprimir o archivar.) Tj T* () Tj T* ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Contents 2 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000002531 00000 n 
+0000002657 00000 n 
+0000002714 00000 n 
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+2763
+%%EOF
