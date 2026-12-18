@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 3614 >>
+stream
+BT /F1 11 Tf 48 744 Td 14 TL (Clipping Contest Master Tracker: 30-Creator Views and Payout Distribution) Tj T* () Tj T* () Tj T* () Tj T* (Welcome to the official documentation and architecture for the Clipping Contest Master) Tj T* (Tracker. This spreadsheet system is meticulously engineered to manage a 30-contestant video) Tj T* (clipping competition, track real-time performance metrics, execute a dynamic proportional) Tj T* (payout formula based on a fixed $1,000 prize pool, generate visual analytics via an embedded) Tj T* (chart, and export a clean PDF summary for public announcements or internal auditing.) Tj T* () Tj T* (To set up the tracker, open a new spreadsheet in Microsoft Excel or Google Sheets and) Tj T* (establish the primary data table across the first six columns. Row 1 should serve as your) Tj T* (header row with the following labels: Rank in Column A, Contestant Name in Column B,) Tj T* (Handle/Platform in Column C, Total Views in Column D, Payout Percentage in Column E, and) Tj T* (Final Payout \($\) in Column F. Rows 2 through 31 will house the data for your 30 individual) Tj T* (contestants, ensuring every participant has a dedicated row for performance tracking.) Tj T* () Tj T* (The mathematical core of this competition relies on a dynamic proportional payout formula) Tj T* (that splits the $1,000 prize pool strictly according to audience reach. To calculate this,) Tj T* (the total views accumulated by all 30 contestants must be summed in a designated total cell,) Tj T* (located at the bottom of the views column, such as cell D32, using the formula equals sum) Tj T* (open parentheses D2 colon D31 close parentheses. For each individual contestant in row $i$,) Tj T* (their Payout Percentage in Column E is calculated by dividing their specific view count by) Tj T* (the total views, written as equals D$i$ divided by D$32. To determine their monetary reward) Tj T* (in Column F, multiply their payout percentage by the fixed prize pool of $1,000, formatted as) Tj T* (currency, using the formula equals E$i$ multiplied by 1000. This guarantees that every single) Tj T* (dollar of the $1,000 pool is distributed proportionally, completely eliminating rounding) Tj T* (errors by utilizing precise decimal allocations.) Tj T* () Tj T* (For visual engagement and quick executive summaries, a 2D Bar or Column Chart should be) Tj T* (embedded directly alongside the data table. Highlight the Contestant Name column and the) Tj T* (Final Payout column, navigate to the insert menu, and select a horizontal bar chart sorted in) Tj T* (descending order from highest earner to lowest. This chart instantly visualizes the) Tj T* (competitive landscape, highlighting the top performers who captured the lion's share of the) Tj T* (prize pool and providing an intuitive graphic that can be easily screenshotted or integrated) Tj T* (into presentation decks for community updates.) Tj T* () Tj T* (When the contest concludes and final metrics are locked, generating the official PDF summary) Tj T* (requires a specific print-area and layout configuration. Highlight the entire range from the) Tj T* (contest title down to row 31, open your page setup settings, and select fit to one page wide) Tj T* (to ensure the document remains clean and readable. Adjust the page orientation to landscape,) Tj T* (apply a professional minimalist theme, and use the export to PDF function to generate a) Tj T* (pristine, shareable report that displays the final rankings, total views, and exact cash) Tj T* (payouts ready for public distribution and winner announcements.) Tj T* () Tj T* ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Contents 2 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000003745 00000 n 
+0000003871 00000 n 
+0000003928 00000 n 
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+3977
+%%EOF
