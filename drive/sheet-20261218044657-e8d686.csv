@@ -1,0 +1,9 @@
+Bill Name,Category,Monthly Amount,Due Day,Auto-Pay,Account
+Rent/Mortgage,Housing,1500.00,1,TRUE,Primary Checking
+Electricity,Utilities,120.00,15,TRUE,Credit Card
+Internet,Utilities,75.00,22,TRUE,Credit Card
+Car Insurance,Insurance,110.00,5,TRUE,Primary Checking
+Streaming Services,Entertainment,45.00,10,TRUE,Credit Card
+Student Loan,Debt,250.00,12,TRUE,Primary Checking
+Mobile Phone,Utilities,85.00,18,TRUE,Credit Card
+Gym Membership,Health,50.00,1,FALSE,Credit Card
