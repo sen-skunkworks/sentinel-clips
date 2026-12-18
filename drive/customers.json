@@ -1,0 +1,12 @@
+{
+  "Ana": {
+    "orders": 3,
+    "total_spent": 60,
+    "avg_spent": 20.0
+  },
+  "Ben": {
+    "orders": 2,
+    "total_spent": 20.0,
+    "avg_spent": 10.0
+  }
+}
