@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 2146 >>
+stream
+BT /F1 11 Tf 48 744 Td 14 TL (Guía y Estructura para tu Hoja de Cálculo de Gastos Mensuales) Tj T* () Tj T* () Tj T* () Tj T* (Para llevar un control efectivo de tus finanzas personales, optimizar tus ahorros y poder) Tj T* (generar un reporte visual con gráficos y un resumen listo para exportar a PDF, te recomiendo) Tj T* (seguir esta guía de diseño para aplicarla en tu programa de hojas de cálculo favorito, como) Tj T* (Microsoft Excel o Google Sheets.) Tj T* () Tj T* (La estructura se divide en tres secciones principales dentro de la misma hoja para facilitar) Tj T* (la automatización: el Registro de Movimientos, el Resumen Mensual y la Visualización Gráfica.) Tj T* () Tj T* (En la primera sección, crea una tabla llamada "Registro de Gastos" con las siguientes) Tj T* (columnas: Fecha, Categoría \(por ejemplo: Alquiler, Alimentación, Transporte, Ocio,) Tj T* (Servicios\), Descripción, Método de Pago e Importe. Aquí deberás anotar cada gasto diario que) Tj T* (realice a lo largo del mes.) Tj T* () Tj T* (En la segunda sección, diseña un "Resumen Mensual" que consolide la información. Utiliza) Tj T* (fórmulas automáticas para calcular el total gastado por cada categoría utilizando la función) Tj T* (sumar por condiciones, además de calcular el total general del mes y compararlo con tu) Tj T* (presupuesto inicial para obtener tu saldo disponible.) Tj T* () Tj T* (La tercera sección corresponde al "Gráfico de Gastos". Selecciona los datos de las categorías) Tj T* (y sus respectivos totales en el resumen, y añade un gráfico circular o de pastel. Este) Tj T* (gráfico te permitirá identificar de un solo vistazo qué área consume mayor porcentaje de tus) Tj T* (ingresos mensuales.) Tj T* () Tj T* (Finalmente, para obtener el documento en formato PDF con calidad profesional, ve al menú de) Tj T* (impresión o exportación de tu programa, configura la orientación de la página en horizontal) Tj T* (para que el gráfico y las tablas respiren adecuadamente, selecciona la opción "Ajustar a una) Tj T* (página" y guarda el archivo directamente como PDF para tu archivo personal o historial) Tj T* (financiero.) Tj T* () Tj T* ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Contents 2 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000002277 00000 n 
+0000002403 00000 n 
+0000002460 00000 n 
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+2509
+%%EOF
