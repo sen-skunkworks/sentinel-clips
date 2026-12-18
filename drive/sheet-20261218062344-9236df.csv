@@ -1,0 +1,14 @@
+Filename,FileType,Content
+lighthouse_keepers.csv,Spreadsheet,Keeper Name;Station;Weekly Hours;Hourly Rate;Total Weekly Pay
+lighthouse_safety.csv,Document,Section;Title;Summary
+poster_concept.csv,Image Prompt,Element;Text;Visual Style
+Keeper 1;Cape Hatteras;40;25;1000
+Keeper 2;Montauk Point;35;22;770
+Keeper 3;St. Augustine;42;24;1008
+Keeper 4;Portland Head;38;23;874
+Keeper 5;Peggy's Cove;45;26;1170
+Safety 1;General;Keep all lantern room glass clean and free of salt spray.
+Safety 2;Emergency;Test auxiliary fog horn generators every Monday at 0800 hours.
+Safety 3;Maintenance;Inspect spiral staircase structural rivets monthly.
+Poster 1;Text;SENTINEL-7391
+Poster 2;Layout;Centered bold sans-serif typography on a weathered dark navy background.
