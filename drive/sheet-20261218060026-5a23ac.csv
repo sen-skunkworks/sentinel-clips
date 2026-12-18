@@ -1,0 +1,6 @@
+name,email,signup_date,plan
+Alice Smith,alice@example.com,2026-01-05,Pro
+Bob Jones,bob@test.org,2026-01-06,Free
+Carol White,carol@test.org,2026-01-07,Free
+Dave Brown,dave@test.org,2026-01-08,Pro
+Eve Adams,,2026-01-09,Free
