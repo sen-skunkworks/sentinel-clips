@@ -1,0 +1,5 @@
+Person,Share Formula,Share Amount
+Person 1,"=ROUND(100/3,2)",33.33
+Person 2,"=ROUND(100/3,2)",33.33
+Person 3,=100-SUM(B2:B3),33.34
+Total,=SUM(C2:C4),100.00
