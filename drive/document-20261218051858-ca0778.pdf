@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 1233 >>
+stream
+BT /F1 11 Tf 48 744 Td 14 TL (Monthly Expense and Savings Report) Tj T* () Tj T* () Tj T* () Tj T* (This document outlines the conversion of your monthly financial data into a structured) Tj T* (spreadsheet format, a visual chart representation, and a final PDF export.) Tj T* () Tj T* (The underlying dataset consists of five primary categories: rent at 1800, food at 600,) Tj T* (transport at 150, fun at 300, and savings at 500, totaling 3350 for the month.) Tj T* () Tj T* (To create the spreadsheet, this data is organized into a two-column table where Column A) Tj T* (lists the Category and Column B lists the Amount, followed by a total sum formula at the) Tj T* (bottom of the column.) Tj T* () Tj T* (The chart is generated as a pie chart to visually display the proportional breakdown of your) Tj T* (budget, highlighting that rent constitutes the largest expense while savings represents a) Tj T* (significant portion of your monthly allocation.) Tj T* () Tj T* (The final PDF version is compiled by taking the spreadsheet and chart layout, rendering it) Tj T* (into a standardized document format, and locking the pages to ensure the financial summary is) Tj T* (ready for printing or digital sharing.) Tj T* () Tj T* ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Contents 2 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000001364 00000 n 
+0000001490 00000 n 
+0000001547 00000 n 
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+1596
+%%EOF
