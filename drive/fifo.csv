@@ -1,0 +1,6 @@
+event,quantity,price,cogs,remaining_qty
+buy,10,5.00,0.00,10
+buy,10,6.00,0.00,20
+sell,15,0.00,80.00,5
+buy,20,7.00,0.00,25
+sell,5,0.00,30.00,20
