@@ -1,0 +1,198 @@
+solid OpenSCAD_Model
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 0 180 140
+      vertex 0 180 0
+    endloop
+  endfacet
+  facet normal -1 -0 0
+    outer loop
+      vertex 0 180 140
+      vertex 0 0 0
+      vertex 0 0 140
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 260 180 140
+      vertex 254 174 140
+      vertex 260 0 140
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 260 180 140
+      vertex 6 174 140
+      vertex 254 174 140
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 6 174 140
+      vertex 0 180 140
+      vertex 6 6 140
+    endloop
+  endfacet
+  facet normal -0 0 1
+    outer loop
+      vertex 0 180 140
+      vertex 6 174 140
+      vertex 260 180 140
+    endloop
+  endfacet
+  facet normal -0 0 1
+    outer loop
+      vertex 254 6 140
+      vertex 260 0 140
+      vertex 254 174 140
+    endloop
+  endfacet
+  facet normal -0 0 1
+    outer loop
+      vertex 6 6 140
+      vertex 260 0 140
+      vertex 254 6 140
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 6 6 140
+      vertex 0 0 140
+      vertex 260 0 140
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 140
+      vertex 6 6 140
+      vertex 0 180 140
+    endloop
+  endfacet
+  facet normal 1 -0 0
+    outer loop
+      vertex 260 0 140
+      vertex 260 180 0
+      vertex 260 180 140
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 260 180 0
+      vertex 260 0 140
+      vertex 260 0 0
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 260 180 0
+      vertex 0 180 140
+      vertex 260 180 140
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 180 140
+      vertex 260 180 0
+      vertex 0 180 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
+      vertex 260 180 0
+      vertex 260 0 0
+    endloop
+  endfacet
+  facet normal -0 0 -1
+    outer loop
+      vertex 260 180 0
+      vertex 0 0 0
+      vertex 0 180 0
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 0
+      vertex 260 0 140
+      vertex 0 0 140
+    endloop
+  endfacet
+  facet normal 0 -1 -0
+    outer loop
+      vertex 260 0 140
+      vertex 0 0 0
+      vertex 260 0 0
+    endloop
+  endfacet
+  facet normal 1 -0 0
+    outer loop
+      vertex 6 6 140
+      vertex 6 174 6
+      vertex 6 174 140
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 6 174 6
+      vertex 6 6 140
+      vertex 6 6 6
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 254 6 6
+      vertex 254 174 140
+      vertex 254 174 6
+    endloop
+  endfacet
+  facet normal -1 -0 0
+    outer loop
+      vertex 254 174 140
+      vertex 254 6 6
+      vertex 254 6 140
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 6 174 6
+      vertex 254 174 140
+      vertex 6 174 140
+    endloop
+  endfacet
+  facet normal 0 -1 -0
+    outer loop
+      vertex 254 174 140
+      vertex 6 174 6
+      vertex 254 174 6
+    endloop
+  endfacet
+  facet normal -0 0 1
+    outer loop
+      vertex 6 174 6
+      vertex 254 6 6
+      vertex 254 174 6
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 254 6 6
+      vertex 6 174 6
+      vertex 6 6 6
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 254 6 6
+      vertex 6 6 140
+      vertex 254 6 140
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 6 6 140
+      vertex 254 6 6
+      vertex 6 6 6
+    endloop
+  endfacet
+endsolid OpenSCAD_Model
