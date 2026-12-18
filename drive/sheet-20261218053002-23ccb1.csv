@@ -1,0 +1,9 @@
+Sneaker,Brand,Model,Size,Purchase Price,Sale Price,Platform,Purchase Date,Sale Date,Status,Profit
+Air Jordan 1 Retro High,Nike,OG Chicago,10.5,180.00,450.00,StockX,2023-10-15,2023-11-01,Sold,270.00
+Yeezy Boost 350 V2,Adidas,Bred,9.5,220.00,320.00,GOAT,2023-10-20,2023-11-05,Sold,100.00
+Dunk Low,Nike,Panda,11.0,115.00,160.00,Local,2023-11-01,,In Stock,45.00
+New Balance 550,New Balance,White/Grey,8.5,110.00,150.00,eBay,2023-11-10,2023-11-18,Sold,40.00
+Air Jordan 4 Retro,Nike,Bred,10.0,215.00,0.00,,2023-11-15,,In Stock,-215.00
+Travis Scott x Air Jordan 1 Low,Nike,Olive,9.0,150.00,1250.00,StockX,2023-11-20,2023-11-25,Sold,1100.00
+Foam Runner,Adidas,Sand,10.0,90.00,140.00,GOAT,2023-11-22,2023-11-30,Sold,50.00
+Campus 00s,Adidas,Core Black,9.0,110.00,0.00,,2023-12-01,,In Stock,-110.00
