@@ -1,0 +1,5 @@
+Item,Quantity,Price,Revenue
+Apples,10,2.00,=B2*C2
+Bananas,25,1.50,=B3*C3
+Oranges,8,3.00,=B4*C4
+Total Revenue,,,=SUM(D2:D4)
