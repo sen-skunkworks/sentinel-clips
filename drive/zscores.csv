@@ -1,0 +1,6 @@
+series,value,zscore
+alpha,10,-0.6325
+alpha,12,-0.2530
+alpha,14,0.0000
+alpha,16,0.2530
+alpha,18,0.6325
