@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 1780 >>
+stream
+BT /F1 11 Tf 48 744 Td 14 TL (Weekly Food Spending Tracker Guide) Tj T* () Tj T* () Tj T* () Tj T* (Managing your food budget doesn't have to be complicated. This guide outlines how to set up) Tj T* (your weekly food spending tracker and visual chart using standard spreadsheet software like) Tj T* (Microsoft Excel or Google Sheets.) Tj T* () Tj T* (To get started, open a new blank spreadsheet and set up four simple columns across the top) Tj T* (row: Day, Meal Type, Description, and Cost. In the Day column, list out Monday through) Tj T* (Sunday. Use the Meal Type column to specify whether the purchase was breakfast, lunch,) Tj T* (dinner, snacks, or groceries. In the Description column, write down the name of the) Tj T* (restaurant or grocery store, and enter the exact dollar amount in the Cost column.) Tj T* () Tj T* (At the bottom of your Cost column, use the sum function to calculate your total weekly) Tj T* (spending. For example, typing equals sum open parenthesis C2 colon C15 close parenthesis will) Tj T* (automatically add up all your food expenses for the week. This gives you a clear, single) Tj T* (number representing your total food consumption costs for that specific week.) Tj T* () Tj T* (To create the chart, highlight your Description and Cost columns, click on the insert menu,) Tj T* (and select a pie chart or a bar chart. This visual representation will instantly show you) Tj T* (where your money is going, making it easy to see if you are spending more on dining out or) Tj T* (buying groceries.) Tj T* () Tj T* (Finally, to save this document as a PDF, simply click on File, select Print or Export, and) Tj T* (choose Save as PDF. This allows you to easily save, print, or share your weekly food spending) Tj T* (report.) Tj T* () Tj T* ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Contents 2 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000001911 00000 n 
+0000002037 00000 n 
+0000002094 00000 n 
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+2143
+%%EOF
