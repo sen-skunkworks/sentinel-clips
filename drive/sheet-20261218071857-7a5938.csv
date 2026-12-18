@@ -1,0 +1,5 @@
+Function,Formula,Result
+"Truncate,TRUNC(-1.99",0),-1
+"Round,ROUND(2.675",2),2.68
+"Round Up,ROUNDUP(-1.01",0),-2
+"Round Down,ROUNDDOWN(1.99",0),1
