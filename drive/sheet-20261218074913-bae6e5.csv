@@ -1,0 +1,4 @@
+email,name,date,amount
+alice@example.com,"Smith, Alice",2026-02-01,-300.50
+bob@example.com,Bob Lee,2026-01-15,0.00
+carol@example.com,Carol Jones,2024-02-29,45.50
