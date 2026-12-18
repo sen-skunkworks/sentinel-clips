@@ -1,0 +1,5 @@
+Scenario,Annual Profit ($),Payback Period (Years),Implied Initial Investment ($),5-Year Cumulative Profit ($),10-Year Cumulative Profit ($),PDF Summary Notes
+Low Scenario,800,10.0,8000,4000,8000,Conservative case; breakeven at 10 years; lowest risk and return
+Base Scenario,2300,3.5,8050,11500,23000,Expected outcome; achieves full capital return mid-way through Year 4
+High Scenario,3800,2.1,7980,19000,38000,Aggressive upside; rapid capital recovery within 25 months; highest ROI
+Average / Benchmark,2300,5.2,8010,11500,23000,Comparative baseline across modeled scenarios with ~$8k initial capital outlay
