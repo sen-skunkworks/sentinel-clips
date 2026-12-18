@@ -1,0 +1,7 @@
+Item,Amount
+Income,3200
+Rent,1200
+Food,840
+Transport,200
+Total Expenses,"=SUM(B3,B4,B5)"
+Remaining,=B2-B6
