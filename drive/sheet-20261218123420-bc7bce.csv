@@ -1,0 +1,13 @@
+Item,Category,Amount
+Revenue,Income,100000
+Cost of Goods Sold,Expense,30000
+Operating Expenses,Expense,20000
+Marketing Expenses,Expense,15000
+R&D Expenses,Expense,10000
+Total Expenses,Expense,75000
+Remaining,Income,25000
+Element,Symbol,Atomic Number
+Lanthanum,Lanthanum,57
+Cerium,Cerium,58
+Praseodymium,Praseodymium,59
+Neodymium,Neodymium,60
