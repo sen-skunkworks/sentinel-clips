@@ -1,0 +1,19 @@
+Category,Item/Task,Description/Details,Estimated Cost,Status,Owner
+Venue,The Bordentown (Williamsburg),Industrial loft space with skyline views,8500,Shortlisted,Sarah
+Venue,A/B Studios (Greenpoint),Daylight studio with built-in AV,6500,Contacted,Sarah
+Venue,The Weyline (DUMBO),Historic brick-walled warehouse,11000,Booked,Sarah
+Budget,Venue Rental,Base fee for 6-hour block including setup/teardown,8500,Confirmed,Finance
+Budget,Catering & Bar,Passed hors d'oeuvres and open bar for 100 guests,6500,Estimated,Operations
+Budget,AV & Production,Projector, microphones, stage lighting, and tech support,2500,Estimated,IT
+Budget,Signage & Branding,Vinyl banners, name tags, and welcome boards,800,Estimated,Marketing
+Budget,Photography & Video,Professional event coverage and highlight reel,1800,Confirmed,Marketing
+Budget,Swag Bags,Custom notebooks, pens, and branded tech accessories,1500,Estimated,Marketing
+Budget,Staffing,3 brand ambassadors and 2 coat check attendants,900,Estimated,Operations
+Budget,Contingency Fund,10 percent buffer for miscellaneous expenses,2850,Allocated,Finance
+Run of Show,Setup & Vendor Load-In,AV check, catering delivery, and branding placement,12:00 PM - 3:00 PM,Scheduled,Operations
+Run of Show,Team Briefing,Run-through with staff, speakers, and tech crew,3:00 PM - 3:30 PM,Scheduled,Sarah
+Run of Show,Doors Open & Networking,Guest arrival, registration, and background music,4:00 PM - 5:00 PM,Scheduled,Marketing Team
+Run of Show,Welcome Remarks,CEO opening speech and product vision introduction,5:00 PM - 5:20 PM,Scheduled,CEO
+Run of Show,Product Reveal & Demo,Live feature walkthrough and Q&A session,5:20 PM - 6:00 PM,Scheduled,Head of Product
+Run of Show,Cocktail Reception,Networking, drinks, food stations, and hands-on product testing,6:00 PM - 8:00 PM,Scheduled,All Staff
+Run of Show,Event Concludes & Breakdown,Guest exit, pack down, and venue handover,8:00 PM - 10:00 PM,Scheduled,Operations
