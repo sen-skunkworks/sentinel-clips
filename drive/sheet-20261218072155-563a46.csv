@@ -1,0 +1,9 @@
+Student,Score,Status
+Ana,90,"Pass, honors"
+Ben,80,"Pass, honors"
+Cy,70,"Pass, honors"
+Dee,64,Fail
+Eli,64,Fail
+Count (>=70),3,
+Sum (>=70),240,
+Average (>=70),80,
