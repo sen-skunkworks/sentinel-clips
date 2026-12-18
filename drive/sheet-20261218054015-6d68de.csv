@@ -1,0 +1,9 @@
+Categoria,Orçamento (R$),Realizado (R$),Diferença (R$),Status
+Alimentação,1200.00,1150.00,50.00,Dentro do Orçamento
+Moradia,2500.00,2500.00,0.00,No Limite
+Transporte,600.00,680.00,-80.00,Acima do Orçamento
+Lazer,400.00,350.00,50.00,Dentro do Orçamento
+Saúde,300.00,150.00,150.00,Dentro do Orçamento
+Educação,500.00,500.00,0.00,No Limite
+Outros,300.00,220.00,80.00,Dentro do Orçamento
+TOTAL,5800.00,5550.00,250.00,Economia Geral
