@@ -1,0 +1,11 @@
+Employee,Salary in Thousands
+Employee 1,40
+Employee 2,42
+Employee 3,45
+Employee 4,47
+Employee 5,50
+Employee 6,52
+Employee 7,55
+Employee 8,300
+Mean Salary,=AVERAGE(B2:B9)
+Median Salary,=MEDIAN(B2:B9)
