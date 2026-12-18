@@ -1,0 +1,15 @@
+warehouses:
+  North:
+    bins:
+      - name: A1
+        qty: 10
+      - name: A2
+        qty: 5
+    total_qty: 15
+  South:
+    bins:
+      - name: B1
+        qty: 7
+      - name: B2
+        qty: 3
+    total_qty: 10
