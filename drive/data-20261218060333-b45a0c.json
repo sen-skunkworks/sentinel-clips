@@ -1,0 +1,24 @@
+{
+  "openings": [
+    {
+      "name": "Sicilian Defense",
+      "first_moves": "1. e4 c5"
+    },
+    {
+      "name": "Queen's Gambit",
+      "first_moves": "1. d4 d5 2. c4"
+    },
+    {
+      "name": "Ruy Lopez",
+      "first_moves": "1. e4 e5 2. Nf3 Nc6 3. Bb5"
+    },
+    {
+      "name": "King's Indian Defense",
+      "first_moves": "1. d4 Nf6 2. c4 g6"
+    },
+    {
+      "name": "French Defense",
+      "first_moves": "1. e4 e6"
+    }
+  ]
+}
