@@ -1,0 +1,5 @@
+filename,file_type,content_type,description,size_bytes
+morning_routine_guide.docx,document,application/vnd.openxmlformats-officedocument.wordprocessingml.document,A comprehensive guide detailing effective morning routines for productivity and wellness,15420
+habit_tracker.xlsx,spreadsheet,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,A 30-day interactive habit tracking spreadsheet with automated weekly summary charts,24890
+morning_routine_summary.mp3,audio,audio/mpeg,A 2-minute soothing audio summary and guided walkthrough of the morning routine,2048000
+routine_bundle.zip,archive,application/zip,Compressed zip bundle containing the guide, tracker, and audio summary file,2088310
