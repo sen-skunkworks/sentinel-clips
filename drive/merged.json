@@ -1,0 +1,13 @@
+{
+  "filename": "merged.json",
+  "content": {
+    "a": {
+      "x": 1,
+      "y": 20,
+      "z": 30
+    },
+    "b": [
+      9
+    ]
+  }
+}
