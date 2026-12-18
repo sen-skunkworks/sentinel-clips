@@ -1,0 +1,4 @@
+group,count,median,mode,above_median
+Blue,5,7,7,2
+Green,4,85,,2
+Red,6,15.5,,3
