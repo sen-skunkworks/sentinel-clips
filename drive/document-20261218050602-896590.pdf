@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 1664 >>
+stream
+BT /F1 11 Tf 48 744 Td 14 TL (Monthly Budget Distribution) Tj T* () Tj T* () Tj T* () Tj T* (Here is the conversion of your requested budget data into a structured financial breakdown,) Tj T* (ready for spreadsheet import, visualization, and PDF generation.) Tj T* () Tj T* (The provided data consists of five core expense and savings categories: Rent at 1800 dollars,) Tj T* (food at 600 dollars, transport at 150 dollars, fun at 300 dollars, and savings at 500) Tj T* (dollars. The total monthly allocation equals 3350 dollars.) Tj T* () Tj T* (To format this data into a spreadsheet, create a table with two columns. Label the first) Tj T* (column Category and the second column Amount. Enter Rent, Food, Transport, Fun, and Savings) Tj T* (down the first column, and their corresponding numerical values in the second column. Add a) Tj T* (summary row at the bottom using a sum formula to calculate the total of 3350 dollars.) Tj T* () Tj T* (To create a chart, select the spreadsheet table and insert a pie chart or a bar graph. A pie) Tj T* (chart is particularly effective here because it visually demonstrates the percentage share of) Tj T* (each category against the total budget, clearly highlighting that rent consumes the largest) Tj T* (portion while transport represents the smallest.) Tj T* () Tj T* (To generate the PDF, open the spreadsheet application containing your budget table and chart,) Tj T* (navigate to the file export or print menu, and select Save as PDF. Adjust the page setup to) Tj T* (landscape if necessary to ensure both the data table and the visual chart fit cleanly onto a) Tj T* (single, professional page.) Tj T* () Tj T* ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Contents 2 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000001795 00000 n 
+0000001921 00000 n 
+0000001978 00000 n 
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+2027
+%%EOF
