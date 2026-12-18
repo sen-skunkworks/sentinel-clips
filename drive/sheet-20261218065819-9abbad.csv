@@ -1,0 +1,4 @@
+Scenario,Initial Value,Step 1 Calculation,Step 2 Calculation,Final Value,Net/Effective Change (%)
+A: Jacket Price Cycle,=80,=B2*(1+0.25),=C2*(1-0.25),=D2,=(E2-B2)/B2*100
+B: Double Discount Item,=200,=B3*(1-0.30),=C3*(1-0.10),=D3,=(B3-E3)/B3*100
+C: Compound Growth Investment,=100,=B4*(1+0.10),=C4*(1+0.10),=D4,=(E4-B4)/B4*100
