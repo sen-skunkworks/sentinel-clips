@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 1901 >>
+stream
+BT /F1 11 Tf 48 744 Td 14 TL (Controle de Despesas Mensais) Tj T* () Tj T* () Tj T* () Tj T* (Para manter suas finanças organizadas, criei a estrutura ideal para uma planilha de controle) Tj T* (de despesas mensais, que você pode montar facilmente no Excel ou no Google Sheets. A planilha) Tj T* (foi pensada para ser prática, automatizada e visual, permitindo gerar um resumo perfeito para) Tj T* (PDF.) Tj T* () Tj T* (Na primeira aba da sua planilha, monte uma tabela principal dividida em colunas: Data,) Tj T* (Descrição, Categoria, Forma de Pagamento e Valor. Nas categorias, utilize opções como) Tj T* (Moradia, Alimentação, Transporte, Lazer, Saúde e Educação. Isso facilitará a visualização de) Tj T* (para onde está indo o seu dinheiro no final do mês.) Tj T* () Tj T* (Acima ou ao lado da tabela de lançamentos, crie um "Resumo Executivo". Nele, utilize fórmulas) Tj T* (automáticas para calcular o Total de Receitas, o Total de Despesas e o Saldo Final \(Receitas) Tj T* (menos Despesas\). Adicione também uma pequena tabela por categoria, somando quanto foi gasto) Tj T* (em cada uma delas através da função SOMA SE.) Tj T* () Tj T* (Para adicionar o gráfico, selecione a tabela de resumo por categoria, vá até a aba deInserir) Tj T* (e escolha o gráfico de Setores \(Pizza\) ou de Colunas. Esse gráfico deve ficar em evidência no) Tj T* (topo da planilha para que, ao bater o olho, você identifique qual categoria consome a maior) Tj T* (parte do seu orçamento.) Tj T* () Tj T* (Para exportar o seu resumo em PDF, ajuste a área de impressão da planilha selecionando apenas) Tj T* (a tabela de resumo e o gráfico. No Excel ou Google Sheets, vá em Arquivo, clique em Salvar) Tj T* (Como ou Baixar e selecione a opção Formato PDF. Certifique-se de marcar a opção Ajustar à) Tj T* (página para que o relatório fique limpo, profissional e pronto para acompanhamento mensal.) Tj T* () Tj T* ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Contents 2 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000002032 00000 n 
+0000002158 00000 n 
+0000002215 00000 n 
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+2264
+%%EOF
