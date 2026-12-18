@@ -1,0 +1,13 @@
+Fecha,Categoria,Descripcion,Tipo,Monto,MetodoPago
+2023-10-01,Ingreso,Salario Mensual,Ingreso,2500.00,Transferencia
+2023-10-02,Vivienda,Alquiler apartamento,Gasto,850.00,Transferencia
+2023-10-03,Alimentación,Supermercado semanal,Gasto,125.50,Tarjeta Credito
+2023-10-04,Transporte,Recarga tarjeta metro,Gasto,40.00,Efectivo
+2023-10-05,Entretenimiento,Cine y cena,Gasto,65.00,Tarjeta Credito
+2023-10-10,Servicios,Electricidad e Internet,Gasto,95.20,Transferencia
+2023-10-12,Alimentación,Mercado local,Gasto,45.30,Efectivo
+2023-10-15,Salud,Farmacia,Gasto,22.40,Tarjeta Credito
+2023-10-20,Entretenimiento,Suscripcion Streaming,Gasto,15.99,Tarjeta Credito
+2023-10-25,Alimentación,Supermercado fin de mes,Gasto,110.00,Tarjeta Credito
+2023-10-28,Otros,Regalo cumpleaños,Gasto,30.00,Efectivo
+2023-10-31,Ingreso,Venta articulo usado,Ingreso,80.00,Efectivo
