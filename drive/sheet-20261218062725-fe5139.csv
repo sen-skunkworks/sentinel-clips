@@ -1,0 +1,8 @@
+Description,Amount
+Bill Total,100.00
+Number of People,3
+Raw Share per Person,=B2/B3
+Person 1 Rounded Share,=ROUNDUP(B4,2)
+Person 2 Rounded Share,=ROUND(B4,2)
+Person 3 Rounded Share,=B2-(B5+B6)
+Sum of Shares,=B5+B6+B7
