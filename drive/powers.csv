@@ -1,5 +1,6 @@
-square,cube,sqrt
-4,8,1.41
-49,343,2.65
-144,1728,3.46
-400,8000,4.47
+n,is_square,is_cube
+64,false,true
+36,true,false
+27,false,true
+100,true,false
+8,false,true
