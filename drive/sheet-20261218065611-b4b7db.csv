@@ -1,0 +1,10 @@
+Metric,Value
+,10
+,3
+,20
+,1
+,30
+,6
+,10
+Median,=MEDIAN(B2:B8)
+Mean,=AVERAGE(B2:B8)
