@@ -1,0 +1,4 @@
+Month,Scenario,Startup Cost,Monthly Revenue,Monthly Costs,Monthly Profit,Payback Period (Months),Notes
+1,Pessimistic,8000,3000,2200,800,10.0,Slow start due to low foot traffic
+1,Base,8000,4500,2200,2300,3.5,Steady growth matching local average
+1,Optimistic,8000,6000,2200,3800,2.1,High volume and strong catering sales
