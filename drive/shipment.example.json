@@ -1,0 +1,6 @@
+{
+  "id": "shp_123456",
+  "carrier": "FedEx",
+  "weightKg": 2.5,
+  "status": "shipped"
+}

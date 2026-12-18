@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shipment",
+  "type": "object",
+  "required": [
+    "id",
+    "carrier",
+    "weightKg",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "carrier": {
+      "type": "string"
+    },
+    "weightKg": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "shipped",
+        "delivered"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
