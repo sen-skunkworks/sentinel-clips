@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 2047 >>
+stream
+BT /F1 11 Tf 48 744 Td 14 TL (Guia Completo para Controle de Despesas Mensais) Tj T* () Tj T* () Tj T* () Tj T* (Para organizar suas finanças pessoais de forma eficiente, a melhor ferramenta é uma planilha) Tj T* (que combine praticidade, visualização clara e um resumo pronto para impressão ou envio em) Tj T* (PDF. Abaixo, apresento o passo a passo de como estruturar essa planilha no Excel ou Google) Tj T* (Planilhas.) Tj T* () Tj T* (Estrutura da Planilha: A ferramenta deve ser dividida em três partes principais: o cadastro) Tj T* (de transações, o resumo mensal e a área visual. Na primeira aba, crie colunas para Data,) Tj T* (Descrição, Categoria \(ex: Alimentação, Moradia, Lazer, Transporte\) e Valor. Essa será a base) Tj T* (onde você registrará todos os seus gastos do dia a dia.) Tj T* () Tj T* (Resumo Financeiro Automático: Logo acima ou ao lado da tabela de lançamentos, monte um) Tj T* (pequeno quadro resumo. Use fórmulas para calcular o total gasto por categoria \(usando a) Tj T* (função SOMASE\) e o total geral do mês. Adicione também um campo para a sua Renda Mensal,) Tj T* (permitindo calcular o Saldo Final \(Renda menos Despesas\) para saber se você está no azul ou) Tj T* (no vermelho.) Tj T* () Tj T* (Geração de Gráficos: Para facilitar a análise visual, selecione as colunas de Categoria e) Tj T* (Total por Categoria e insira um gráfico de rosca ou de pizza. Esse gráfico mostrará) Tj T* (exatamente para onde está indo o seu dinheiro, evidenciando qual área consome a maior parte) Tj T* (do seu orçamento mensal.) Tj T* () Tj T* (Exportando para PDF: Quando o mês encerrar ou sempre que precisar compartilhar o relatório,) Tj T* (você pode exportar o documento facilmente. No Excel ou Google Planilhas, vá em Arquivo,) Tj T* (selecione a opção Imprimir ou Exportar, ajuste a escala para "Ajustar à página" para que tudo) Tj T* (caia perfeitamente em uma única folha A4, e salve como documento PDF. Desta forma, você terá) Tj T* (um histórico limpo, profissional e organizado de suas finanças.) Tj T* () Tj T* ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Contents 2 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000002178 00000 n 
+0000002304 00000 n 
+0000002361 00000 n 
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+2410
+%%EOF
