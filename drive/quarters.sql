@@ -1,0 +1,11 @@
+SELECT 
+    customer,
+    COALESCE(SUM(CASE WHEN CAST(STRFTIME('%m', order_date) AS INTEGER) BETWEEN 1 AND 3 THEN amount END), 0) AS q1,
+    COALESCE(SUM(CASE WHEN CAST(STRFTIME('%m', order_date) AS INTEGER) BETWEEN 4 AND 6 THEN amount END), 0) AS q2,
+    COALESCE(SUM(CASE WHEN CAST(STRFTIME('%m', order_date) AS INTEGER) BETWEEN 7 AND 9 THEN amount END), 0) AS q3,
+    COALESCE(SUM(CASE WHEN CAST(STRFTIME('%m', order_date) AS INTEGER) BETWEEN 10 AND 12 THEN amount END), 0) AS q4,
+    SUM(amount) AS total
+FROM orders
+WHERE STRFTIME('%Y', order_date) = '2026'
+GROUP BY customer
+ORDER BY customer;
