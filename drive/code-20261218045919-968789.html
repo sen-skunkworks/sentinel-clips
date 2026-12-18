@@ -1,0 +1,94 @@
+import os
+import sys
+import unittest
+from unittest.mock import patch
+import csv
+import urllib.request
+from html.parser import HTMLParser
+
+class TitleParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.in_title = False
+        self.title = ""
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == 'title':
+            self.in_title = True
+
+    def handle_endtag(self, tag):
+        if tag.lower() == 'title':
+            self.in_title = False
+
+    def handle_data(self, data):
+        if self.in_title:
+            self.title += data
+
+def scrape_title(url):
+    req = urllib.request.Request(
+        url, 
+        headers={'User-Agent': 'Mozilla/5.0'}
+    )
+    with urllib.request.urlopen(req) as response:
+        html = response.read().decode('utf-8', errors='ignore')
+    
+    parser = TitleParser()
+    parser.feed(html)
+    return parser.title.strip()
+
+def save_to_csv(title, url, filename="output.csv"):
+    file_exists = os.path.exists(filename)
+    with open(filename, mode='a', newline='', encoding='utf-8') as csv_file:
+        writer = csv.writer(csv_file)
+        if not file_exists:
+            writer.writerow(['URL', 'Title'])
+        writer.writerow([url, title])
+
+class TestScraper(unittest.TestCase):
+    @patch('urllib.request.urlopen')
+    def test_scrape_title(self, mock_urlopen):
+        html_content = "<html><head><title>Test Page Title</title></head><body></body></html>"
+        class MockResponse:
+            def read(self):
+                return html_content.encode('utf-8')
+            def __enter__(self):
+                return self
+            def __exit__(self, exc_type, exc_val, exc_tb):
+                pass
+
+        mock_urlopen.return_value = MockResponse()
+        
+        title = scrape_title("http://example.com")
+        self.assertEqual(title, "Test Page Title")
+
+    def test_save_to_csv(self):
+        filename = "test_output.csv"
+        if os.path.exists(filename):
+            os.remove(filename)
+            
+        save_to_csv("Sample Title", "http://example.com", filename)
+        
+        self.assertTrue(os.path.exists(filename))
+        
+        with open(filename, mode='r', encoding='utf-8') as f:
+            reader = list(csv.reader(f))
+            self.assertEqual(len(reader), 2)
+            self.assertEqual(reader[0], ['URL', 'Title'])
+            self.assertEqual(reader[1], ['http://example.com', 'Sample Title'])
+            
+        os.remove(filename)
+
+if __name__ == '__main__':
+    if len(sys.argv) > 1 and sys.argv[1] == 'test':
+        sys.argv.pop(1)
+        unittest.main()
+    else:
+        target_url = "http://example.com"
+        print(f"Scraping {target_url}...")
+        try:
+            page_title = scrape_title(target_url)
+            print(f"Found Title: {page_title}")
+            save_to_csv(page_title, target_url)
+            print("Saved to output.csv")
+        except Exception as e:
+            print(f"Error: {e}")
