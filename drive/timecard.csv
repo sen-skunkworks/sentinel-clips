@@ -1,6 +1,6 @@
-employee,date,paid_minutes,overtime_minutes
-Jon,2026-03-02,570,90
-Jon,2026-03-03,240,0
-Maya,2026-03-02,480,0
-Maya,2026-03-03,450,0
-Priya,2026-03-02,60,0
+name,date,start,end,break_minutes,paid_minutes,overtime_minutes
+Jon,2026-03-02,08:15,18:45,45,585,105
+Jon,2026-03-03,09:00,13:00,0,240,0
+Maya,2026-03-02,22:00,06:00,30,450,0
+Maya,2026-03-03,09:00,17:30,30,480,0
+Priya,2026-03-02,23:30,00:30,0,60,0
