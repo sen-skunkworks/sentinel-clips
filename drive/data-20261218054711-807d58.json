@@ -1,0 +1,109 @@
+{
+  "weekly_schedule": [
+    {
+      "day": "Monday",
+      "focus": "Chest and Triceps",
+      "exercises": [
+        {
+          "name": "Barbell Bench Press",
+          "sets": 4,
+          "reps": "8-10"
+        },
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": 3,
+          "reps": "10-12"
+        },
+        {
+          "name": "Tricep Pushdowns",
+          "sets": 3,
+          "reps": "12-15"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "focus": "Back and Biceps",
+      "exercises": [
+        {
+          "name": "Pull-ups",
+          "sets": 3,
+          "reps": "8-10"
+        },
+        {
+          "name": "Barbell Row",
+          "sets": 4,
+          "reps": "8-10"
+        },
+        {
+          "name": "Dumbbell Bicep Curls",
+          "sets": 3,
+          "reps": "10-12"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "focus": "Rest",
+      "exercises": []
+    },
+    {
+      "day": "Thursday",
+      "focus": "Legs",
+      "exercises": [
+        {
+          "name": "Barbell Squat",
+          "sets": 4,
+          "reps": "6-8"
+        },
+        {
+          "name": "Romanian Deadlift",
+          "sets": 3,
+          "reps": "8-10"
+        },
+        {
+          "name": "Leg Press",
+          "sets": 3,
+          "reps": "10-12"
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "focus": "Shoulders and Abs",
+      "exercises": [
+        {
+          "name": "Overhead Press",
+          "sets": 4,
+          "reps": "8-10"
+        },
+        {
+          "name": "Lateral Raises",
+          "sets": 4,
+          "reps": "12-15"
+        },
+        {
+          "name": "Plank",
+          "sets": 3,
+          "reps": "60 seconds"
+        }
+      ]
+    },
+    {
+      "day": "Saturday",
+      "focus": "Active Recovery",
+      "exercises": [
+        {
+          "name": "Light Jog or Walking",
+          "sets": 1,
+          "reps": "30 minutes"
+        }
+      ]
+    },
+    {
+      "day": "Sunday",
+      "focus": "Rest",
+      "exercises": []
+    }
+  ]
+}
