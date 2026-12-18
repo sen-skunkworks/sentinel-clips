@@ -1,0 +1,30 @@
+{
+  "balances.json": {
+    "A": {
+      "USD": {
+        "total": 70.0,
+        "count": 2
+      },
+      "EUR": {
+        "total": 50.0,
+        "count": 1
+      }
+    },
+    "B": {
+      "USD": {
+        "total": 225.5,
+        "count": 2
+      },
+      "EUR": {
+        "total": -10.0,
+        "count": 1
+      }
+    },
+    "C": {
+      "EUR": {
+        "total": 0.0,
+        "count": 1
+      }
+    }
+  }
+}
