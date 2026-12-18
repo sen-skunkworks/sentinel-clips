@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "name": "Avocado Toast",
+      "price_cents": 1225,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "spicy": true
+    },
+    {
+      "name": "Berry Bowl",
+      "price_cents": 900,
+      "allergens": [],
+      "spicy": false
+    },
+    {
+      "name": "Tomato Soup",
+      "price_cents": 650,
+      "allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "spicy": false
+    }
+  ]
+}
