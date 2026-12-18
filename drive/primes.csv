@@ -1,0 +1,6 @@
+n,smallest_factor,is_prime
+17,17,false
+24,2,false
+49,7,false
+91,7,false
+2,2,true
