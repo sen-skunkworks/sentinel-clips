@@ -1,0 +1,1 @@
+Warning: the train leaves at 6:45, platform 12, and the ticket costs 19.99 dollars.
