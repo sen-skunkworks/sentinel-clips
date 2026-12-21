@@ -3,108 +3,83 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Velvet Brew Coffee Co.</title>
+<title>Bean & Brew</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:sans-serif;background:#1a1412;color:#f3eee2;line-height:1.5;width:100%}
-nav{position:sticky;top:0;background:#120e0c;display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;z-index:100;border-bottom:1px solid #332824;width:100%}
-.logo{font-weight:bold;font-size:1.2rem;color:#d4a373;letter-spacing:1px}
-.nav-links a{color:#f3eee2;text-decoration:none;margin-left:1.5rem;font-size:0.9rem}
-.nav-links a:hover{color:#d4a373}
-.hero{background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),#2c221e;padding:6rem 2rem;text-align:center;width:100%}
-.hero h1{font-size:2.8rem;margin-bottom:1rem;color:#fdfaf6}
-.hero p{font-size:1.1rem;max-width:600px;margin:0 auto 2rem;color:#d6ccc2}
-.btn{background:#d4a373;color:#1a1412;padding:0.8rem 1.8rem;border:none;border-radius:4px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
-.btn:hover{background:#bc8a5f}
-section{padding:4rem 2rem;width:100%}
-.bg-alt{background:#231b17}
-.section-title{text-align:center;font-size:2rem;margin-bottom:2.5rem;color:#d4a373}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;max-width:1100px;margin:0 auto}
-.card{background:#1a1412;padding:2rem;border-radius:6px;border:1px solid #332824}
-.card h3{margin-bottom:0.5rem;color:#fdfaf6}
-.price{color:#d4a373;font-weight:bold;margin-top:1rem;display:block}
-.story-content{max-width:800px;margin:0 auto;text-align:center;font-size:1.1rem;color:#d6ccc2}
-.story-content p{margin-bottom:1.5rem}
-.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;max-width:1100px;margin:0 auto}
-.contact-info h4{color:#d4a373;margin-bottom:0.5rem}
-.contact-info p{margin-bottom:1rem;color:#d6ccc2}
-form{display:flex;flex-direction:column;gap:1rem}
-input,textarea{padding:0.8rem;border-radius:4px;border:1px solid #332824;background:#120e0c;color:#f3eee2;width:100%}
-footer{background:#120e0c;text-align:center;padding:2rem;border-top:1px solid #332824;color:#88776f;font-size:0.9rem;width:100%}
-@media(max-width:600px){.hero h1{font-size:2rem}.nav-links{display:none}}
+:root { --p: #3c2a21; --a: #d4a373; --bg: #fefae0; --t: #283618; }
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+body { width: 100%; background: var(--bg); color: var(--p); line-height: 1.5; }
+header { position: sticky; top: 0; background: var(--p); color: #fff; width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 1rem 5%; z-index: 10; }
+.logo { font-size: 1.2rem; font-weight: bold; color: var(--a); }
+nav a { color: #fff; text-decoration: none; margin-left: 1.5rem; font-size: 0.9rem; }
+.hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="%233c2a21" width="100" height="100"/></svg>'); background-size: cover; color: #fff; text-align: center; padding: 6rem 1rem; width: 100%; }
+.hero h1 { font-size: 2.5rem; margin-bottom: 0.5rem; color: var(--a); }
+.hero p { font-size: 1.1rem; margin-bottom: 1.5rem; }
+.btn { background: var(--a); color: var(--p); padding: 0.75rem 1.5rem; border: none; font-weight: bold; cursor: pointer; border-radius: 4px; text-decoration: none; display: inline-block; }
+.btn:hover { background: #faedcd; }
+section { width: 100%; padding: 4rem 5%; }
+.sec-title { text-align: center; font-size: 2rem; margin-bottom: 2rem; color: var(--p); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; width: 100%; }
+.card { background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.card h3 { margin-bottom: 0.55rem; color: var(--t); }
+.about { background: #faedcd; text-align: center; }
+.about p { max-width: 600px; margin: 0 auto; }
+.contact form { display: flex; flex-direction: column; gap: 1rem; max-width: 500px; margin: 0 auto; width: 100%; }
+input, textarea { width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 4px; }
+footer { background: var(--p); color: #fff; text-align: center; padding: 2rem; width: 100%; font-size: 0.9rem; }
 </style>
 </head>
 <body>
 
-<nav>
-  <div class="logo">VELVET BREW</div>
-  <div class="nav-links">
+<header>
+  <div class="logo">Bean & Brew</div>
+  <nav>
     <a href="#menu">Menu</a>
-    <a href="#story">Story</a>
-    <a href="#visit">Visit</a>
-  </div>
-</nav>
-
-<header class="hero">
-  <h1>Craft Coffee for the Bold</h1>
-  <p>Sourced from sustainable high-altitude farms, roasted in small batches, and poured with absolute precision.</p>
-  <a href="#menu" class="btn">Explore Menu</a>
+    <a href="#about">Story</a>
+    <a href="#contact">Visit</a>
+  </nav>
 </header>
 
+<section class="hero">
+  <h1>Artisan Coffee, Crafted with Love</h1>
+  <p>Wake up to the finest ethically sourced roast in town.</p>
+  <a href="#menu" class="btn">Explore Menu</a>
+</section>
+
 <section id="menu">
-  <h2 class="section-title">Signature Drinks</h2>
+  <h2 class="sec-title">Our Favorites</h2>
   <div class="grid">
     <div class="card">
-      <h3>Velvet Latte</h3>
-      <p>Double ristretto with micro-foamed oat milk and a hint of dark vanilla bean.</p>
-      <span class="price">$5.50</span>
+      <h3>Signature Espresso</h3>
+      <p>Rich, bold, and perfectly balanced with notes of dark chocolate and caramel.</p>
     </div>
     <div class="card">
-      <h3>Nitro Cold Brew</h3>
-      <p>Steeped for 24 hours, infused with nitrogen for a creamy, cascading stout-like texture.</p>
-      <span class="price">$4.75</span>
+      <h3>Vanilla Oat Latte</h3>
+      <p>Smooth espresso paired with creamy oat milk and house-made vanilla syrup.</p>
     </div>
     <div class="card">
-      <h3>Spiced Honey Mocha</h3>
-      <p>Single-origin espresso, raw wildflower honey, cayenne pepper, and steamed chocolate.</p>
-      <span class="price">$6.00</span>
+      <h3>Cold Brew Tonic</h3>
+      <p>Slow-steeped cold brew poured over artisanal tonic water and citrus zest.</p>
     </div>
   </div>
 </section>
 
-<section id="story" class="bg-alt">
-  <h2 class="section-title">Our Craft</h2>
-  <div class="story-content">
-    <p>Founded in 2018, Velvet Brew began with a simple obsession: bridging the gap between exceptional coffee growers and people who appreciate a meticulous cup.</p>
-    <p>We partner directly with family-owned farms across Ethiopia, Colombia, and Sumatra. Every bean is roasted right here in house, highlighting the unique terroir and complex flavor notes of its origin.</p>
-    <a href="#visit" class="btn">Come Taste the Difference</a>
-  </div>
+<section id="about" class="about">
+  <h2 class="sec-title">Our Story</h2>
+  <p>Founded in 2020, Bean & Brew started with a simple mission: to bring community and exceptional coffee together. Every bean is sustainably harvested, locally roasted, and brewed by passionate baristas dedicated to your daily cup of joy.</p>
 </section>
 
-<section id="visit">
-  <h2 class="section-title">Visit & Connect</h2>
-  <div class="contact-grid">
-    <div class="contact-info">
-      <h4>Location</h4>
-      <p>404 Roaster Lane<br>Seattle, WA 98101</p>
-      <h4>Hours</h4>
-      <p>Mon - Fri: 6am - 6pm<br>Sat - Sun: 7am - 7pm</p>
-      <h4>Say Hello</h4>
-      <p>hello@velvetbrewcoffee.com</p>
-    </div>
-    <div>
-      <form onsubmit="event.preventDefault(); alert('Thanks for reaching out! We will get back to you soon.');">
-        <input type="text" placeholder="Your Name" required>
-        <input type="email" placeholder="Your Email" required>
-        <textarea rows="4" placeholder="Your Message" required></textarea>
-        <button type="submit" class="btn">Send Message</button>
-      </form>
-    </div>
-  </div>
+<section id="contact" class="contact">
+  <h2 class="sec-title">Drop Us a Line</h2>
+  <form onsubmit="event.preventDefault(); alert('Thanks for reaching out! We will get back to you soon.');">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="4" placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
 </section>
 
 <footer>
-  <p>&copy; 2025 Velvet Brew Coffee Co. All rights reserved.</p>
+  <p>&copy; 2025 Bean & Brew Coffee Shop. All rights reserved.</p>
 </footer>
 
 </body>
