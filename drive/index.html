@@ -1,232 +1,228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sentinel Coffee - Guarding Your Morning Ritual</title>
-    <style>
-        :root {
-            --bg-primary: #12100e;
-            --bg-secondary: #1a1714;
-            --accent: #d4a373;
-            --accent-hover: #faedcd;
-            --text-main: #fefae0;
-            --text-muted: #d4d2c9;
-            --card-bg: #221f1b;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sends Coffee - Local Preview</title>
+<style>
+:root {
+  --espresso: #2C1D11;
+  --crema: #E8D4C1;
+  --accent: #D07B36;
+  --light: #F9F6F0;
+  --dark: #1A120B;
+}
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-        body {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background-color: var(--bg-primary);
-            color: var(--text-main);
-            line-height: 1.6;
-        }
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+}
 
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 5%;
+  background-color: var(--espresso);
+  color: var(--light);
+}
 
-        /* Header */
-        header {
-            padding: 2rem 0;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid rgba(212, 163, 115, 0.1);
-        }
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--crema);
+}
 
-        .logo {
-            font-size: 1.5rem;
-            font-weight: 700;
-            letter-spacing: 2px;
-            color: var(--accent);
-            text-transform: uppercase;
-        }
+nav a {
+  color: var(--light);
+  text-decoration: none;
+  margin-left: 2rem;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
 
-        .preview-badge {
-            background: rgba(212, 163, 115, 0.15);
-            color: var(--accent);
-            padding: 0.25rem 0.75rem;
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            border-radius: 4px;
-            border: 1px solid rgba(212, 163, 115, 0.3);
-        }
+nav a:hover {
+  color: var(--accent);
+}
 
-        /* Hero */
-        .hero {
-            padding: 6rem 0 4rem;
-            text-align: center;
-        }
+.hero {
+  background-color: var(--espresso);
+  color: var(--light);
+  padding: 6rem 5% 8rem;
+  text-align: center;
+  position: relative;
+}
 
-        .hero h1 {
-            font-size. 3.5rem;
-            font-size: clamp(2.5rem, 5vw, 4.5rem);
-            margin-bottom: 1.5rem;
-            color: var(--text-main);
-            letter-spacing: -1px;
-        }
+.hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--crema);
+  font-weight: 800;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
 
-        .hero h1 span {
-            color: var(--accent);
-            display: block;
-        }
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 2.5rem;
+  color: #D3C5B4;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
 
-        .hero p {
-            font-size: 1.25rem;
-            color: var(--text-muted);
-            max-width: 600px;
-            margin: 0 auto 2.5rem;
-        }
+.btn {
+  display: inline-block;
+  background-color: var(--accent);
+  color: var(--light);
+  padding: 0.85rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.2s, transform 0.1s;
+}
 
-        .btn {
-            display: inline-block;
-            background-color: var(--accent);
-            color: var(--bg-primary);
-            padding: 0.875rem 2rem;
-            font-size: 1rem;
-            font-weight: 600;
-            text-decoration: none;
-            border-radius: 4px;
-            transition: background-color 0.2s, transform 0.2s;
-            border: none;
-            cursor: pointer;
-        }
+.btn:hover {
+  background-color: #b8682a;
+  transform: translateY(-2px);
+}
 
-        .btn:hover {
-            background-color: var(--accent-hover);
-            transform: translateY(-2px);
-        }
+.features {
+  padding: 5rem 5%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
 
-        /* Sections */
-        section {
-            padding: 5rem 0;
-            border-bottom: 1px solid rgba(212, 163, 115, 0.1);
-        }
+.feature-card {
+  background: white;
+  padding: 2.5rem 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(44, 29, 17, 0.05);
+  border-top: 4px solid var(--accent);
+}
 
-        section h2 {
-            font-size: 2.25rem;
-            margin-bottom: 3rem;
-            text-align: center;
-            color: var(--text-main);
-        }
+.feature-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+  color: var(--espresso);
+}
 
-        /* Grid */
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
+.feature-card p {
+  color: #665C54;
+  font-size: 0.95rem;
+}
 
-        .card {
-            background-color: var(--card-bg);
-            padding: 2.5rem;
-            border-radius: 8px;
-            border: 1px solid rgba(212, 163, 115, 0.1);
-            transition: transform 0.2s;
-        }
+.story {
+  background-color: var(--crema);
+  padding: 5rem 5%;
+  text-align: center;
+}
 
-        .card:hover {
-            transform: translateY(-4px);
-        }
+.story-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
 
-        .card h3 {
-            color: var(--accent);
-            margin-bottom: 1rem;
-            font-size: 1.25rem;
-        }
+.story h2 {
+  font-size: 2.5rem;
+  color: var(--espresso);
+  margin-bottom: 1.5rem;
+}
 
-        .card p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
+.story p {
+  color: #4A3C31;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
 
-        /* Story Section */
-        .story-content {
-            max-width: 700px;
-            margin: 0 auto;
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 1.1rem;
-        }
+footer {
+  background-color: var(--dark);
+  color: #A3968A;
+  text-align: center.center;
+  padding: 3rem 5%;
+  font-size: 0.9rem;
+  text-align: center;
+}
 
-        .story-content p + p {
-            margin-top: 1.5rem;
-        }
+.preview-badge {
+  background-color: #332211;
+  color: var(--crema);
+  text-align: center;
+  padding: 0.5rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
 
-        /* Footer */
-        footer {
-            padding: 3rem 0;
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 0.875rem;
-        }
-
-        @media (max-width: 768px) {
-            .hero {
-                padding: 4rem 0 3rem;
-            }
-            section {
-                padding: 3rem 0;
-            }
-        }
-    </style>
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  nav {
+    display: none;
+  }
+}
+</style>
 </head>
 <body>
 
-    <div class="container">
-        <header>
-            <div class="logo">Sentinel Coffee</div>
-            <div class="preview-badge">Local Preview</div>
-        </header>
+<div class="preview-badge">Local Preview Only — Not Published</div>
 
-        <main>
-            <section class="hero">
-                <h1>Guarding Your <span>Morning Ritual</span></h1>
-                <p>Ethically sourced, masterfully roasted small-batch coffee crafted to elevate your daily awakening.</p>
-                <a href="#blends" class="btn">Explore Our Roasts</a>
-            </section>
+<header>
+  <div class="logo">Sends Coffee</div>
+  <nav>
+    <a href="#features">Blends</a>
+    <a href="#story">Our Story</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-            <section id="blends">
-                <h2>Signature Blends</h2>
-                <div class="grid">
-                    <div class="card">
-                        <h3>The Watchman Dark</h3>
-                        <p>Bold, unapologetic notes of dark chocolate, molasses, and smoked cedar. Roasted for those who demand strength in every cup.</p>
-                    </div>
-                    <div class="card">
-                        <h3>Dawn Sentinel Medium</h3>
-                        <p>A balanced, smooth-drinking profile featuring bright undertones of toasted hazelnut, green apple, and milk chocolate.</p>
-                    </div>
-                    <div class="card">
-                        <h3>Outpost Decaf</h3>
-                        <p>All the rich, complex character of our finest high-altitude beans, entirely decaffeinated using mountain water processes.</p>
-                    </div>
-                </div>
-            </section>
+<section class="hero">
+  <h1>Crafted for the Serious Coffee Lover</h1>
+  <p>Experience ethically sourced, small-batch roasted beans delivered straight to your door. Taste the difference in every single cup.</p>
+  <a href="#features" class="btn">Explore Our Roasts</a>
+</section>
 
-            <section>
-                <h2>The Sentinel Standard</h2>
-                <div class="story-content">
-                    <p>At Sentinel Coffee, we believe that great coffee doesn't happen by accident. It takes vigilance, respect for the land, and an unwavering commitment to the craft of roasting.</p>
-                    <p>We partner directly with independent growers across high-altitude regions to secure the top one percent of Arabica beans. Every batch is roasted to order in small quantities, ensuring absolute freshness arrives at your doorstep.</p>
-                </div>
-            </section>
-        </main>
+<section id="features" class="features">
+  <div class="feature-card">
+    <h3>Single Origin Excellence</h3>
+    <p>Hand-picked beans sourced directly from sustainable high-altitude farms across South America and East Africa.</p>
+  </div>
+  <div class="feature-card">
+    <h3>Small-Batch Roasted</h3>
+    <p>Roasted to order in small quantities by expert artisans to lock in peak flavor notes and rich aromas.</p>
+  </div>
+  <div class="feature-card">
+    <h3>Freshness Guaranteed</h3>
+    <p>Shipped within 24 hours of roasting in eco-friendly valve bags so your coffee arrives at absolute perfection.</p>
+  </div>
+</section>
 
-        <footer>
-            <p>&copy; Sentinel Coffee. All rights reserved. (Local Preview Environment)</p>
-        </footer>
-    </div>
+<section id="story" class="story">
+  <div class="story-content">
+    <h2>Rooted in Passion</h2>
+    <p>At Sends Coffee, we believe that great coffee is more than a morning routine—it’s an experience. We partner directly with dedicated farmers who share our commitment to quality, sustainability, and ethical labor practices.</p>
+    <a href="#features" class="btn">Join the Club</a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2023 Sends Coffee. All rights reserved. (Local Preview Environment)</p>
+</footer>
 
 </body>
 </html>
