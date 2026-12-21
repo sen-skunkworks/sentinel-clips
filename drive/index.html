@@ -1,228 +1,259 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sends Coffee - Local Preview</title>
-<style>
-:root {
-  --espresso: #2C1D11;
-  --crema: #E8D4C1;
-  --accent: #D07B36;
-  --light: #F9F6F0;
-  --dark: #1A120B;
-}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinel Coffee - Local Preview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+        body {
+            background-color: #12100e;
+            color: #f5f2eb;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
 
-body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-  background-color: var(--light);
-  color: var(--dark);
-  line-height: 1.6;
-}
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 2rem;
+            background-color: rgba(18, 16, 14, 0.95);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid #2a2421;
+        }
 
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1.5rem 5%;
-  background-color: var(--espresso);
-  color: var(--light);
-}
+        .brand-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #d4a373;
+            text-transform: uppercase;
+        }
 
-.logo {
-  font-size: 1.5rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  color: var(--crema);
-}
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
 
-nav a {
-  color: var(--light);
-  text-decoration: none;
-  margin-left: 2rem;
-  font-size: 0.95rem;
-  transition: color 0.2s;
-}
+        .nav-links a {
+            color: #f5f2eb;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
 
-nav a:hover {
-  color: var(--accent);
-}
+        .nav-links a:hover {
+            color: #d4a373;
+        }
 
-.hero {
-  background-color: var(--espresso);
-  color: var(--light);
-  padding: 6rem 5% 8rem;
-  text-align: center;
-  position: relative;
-}
+        /* Hero Section */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 1rem;
+            background: linear-gradient(rgba(18, 16, 14, 0.7), rgba(18, 16, 14, 0.9)), 
+                        radial-gradient(circle, #3d312a 0%, #12100e 70%);
+            margin-top: 0;
+        }
 
-.hero h1 {
-  font-size: 3.5rem;
-  margin-bottom: 1.5rem;
-  color: var(--crema);
-  font-weight: 800;
-  max-width: 800px;
-  margin-left: auto;
-  margin-right: auto;
-}
+        .hero-badge {
+            background-color: #2a2421;
+            color: #d4a373;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            border: 1px solid #4a3d35;
+        }
 
-.hero p {
-  font-size: 1.25rem;
-  margin-bottom: 2.5rem;
-  color: #D3C5B4;
-  max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
-}
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 800;
+            margin-bottom: 1rem;
+            max-width: 800px;
+            color: #ffffff;
+            letter-spacing: -1px;
+        }
 
-.btn {
-  display: inline-block;
-  background-color: var(--accent);
-  color: var(--light);
-  padding: 0.85rem 2rem;
-  font-size: 1rem;
-  font-weight: 600;
-  text-decoration: none;
-  border-radius: 4px;
-  transition: background-color 0.2s, transform 0.1s;
-}
+        .subline {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            color: #b0a8a0;
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+        }
 
-.btn:hover {
-  background-color: #b8682a;
-  transform: translateY(-2px);
-}
+        .cta-button {
+            background-color: #d4a373;
+            color: #12100e;
+            padding: 1rem 2.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            box-shadow: 0 4px 20px rgba(212, 163, 115, 0.2);
+        }
 
-.features {
-  padding: 5rem 5%;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 2.5rem;
-  max-width: 1200px;
-  margin: 0 auto;
-}
+        .cta-button:hover {
+            background-color: #faedcd;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(212, 163, 115, 0.3);
+        }
 
-.feature-card {
-  background: white;
-  padding: 2.5rem 2rem;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(44, 29, 17, 0.05);
-  border-top: 4px solid var(--accent);
-}
+        /* Sections */
+        section {
+            padding: 6rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
 
-.feature-card h3 {
-  font-size: 1.35rem;
-  margin-bottom: 1rem;
-  color: var(--espresso);
-}
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 3rem;
+            color: #ffffff;
+        }
 
-.feature-card p {
-  color: #665C54;
-  font-size: 0.95rem;
-}
+        .section-title span {
+            color: #d4a373;
+        }
 
-.story {
-  background-color: var(--crema);
-  padding: 5rem 5%;
-  text-align: center;
-}
+        /* Features Section */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
 
-.story-content {
-  max-width: 700px;
-  margin: 0 auto;
-}
+        .feature-card {
+            background-color: #1a1714;
+            padding: 2.5rem;
+            border-radius: 8px;
+            border: 1px solid #2a2421;
+            transition: transform 0.3s;
+        }
 
-.story h2 {
-  font-size: 2.5rem;
-  color: var(--espresso);
-  margin-bottom: 1.5rem;
-}
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: #d4a373;
+        }
 
-.story p {
-  color: #4A3C31;
-  font-size: 1.1rem;
-  margin-bottom: 2rem;
-}
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
 
-footer {
-  background-color: var(--dark);
-  color: #A3968A;
-  text-align: center.center;
-  padding: 3rem 5%;
-  font-size: 0.9rem;
-  text-align: center;
-}
+        .feature-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
 
-.preview-badge {
-  background-color: #332211;
-  color: var(--crema);
-  text-align: center;
-  padding: 0.5rem;
-  font-size: 0.8rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
+        .feature-card p {
+            color: #a39b93;
+            font-size: 0.95rem;
+        }
 
-@media (max-width: 768px) {
-  .hero h1 {
-    font-size: 2.5rem;
-  }
-  nav {
-    display: none;
-  }
-}
-</style>
-</head>
-<body>
+        /* Products Section */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
 
-<div class="preview-badge">Local Preview Only — Not Published</div>
+        .product-card {
+            background-color: #1a1714;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #2a2421;
+            display: flex;
+            flex-direction: column;
+        }
 
-<header>
-  <div class="logo">Sends Coffee</div>
-  <nav>
-    <a href="#features">Blends</a>
-    <a href="#story">Our Story</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+        .product-image {
+            height: 200px;
+            background-color: #2a2421;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #d4a373;
+            font-size: 3rem;
+        }
 
-<section class="hero">
-  <h1>Crafted for the Serious Coffee Lover</h1>
-  <p>Experience ethically sourced, small-batch roasted beans delivered straight to your door. Taste the difference in every single cup.</p>
-  <a href="#features" class="btn">Explore Our Roasts</a>
-</section>
+        .product-info {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
 
-<section id="features" class="features">
-  <div class="feature-card">
-    <h3>Single Origin Excellence</h3>
-    <p>Hand-picked beans sourced directly from sustainable high-altitude farms across South America and East Africa.</p>
-  </div>
-  <div class="feature-card">
-    <h3>Small-Batch Roasted</h3>
-    <p>Roasted to order in small quantities by expert artisans to lock in peak flavor notes and rich aromas.</p>
-  </div>
-  <div class="feature-card">
-    <h3>Freshness Guaranteed</h3>
-    <p>Shipped within 24 hours of roasting in eco-friendly valve bags so your coffee arrives at absolute perfection.</p>
-  </div>
-</section>
+        .product-info h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: #fff;
+        }
 
-<section id="story" class="story">
-  <div class="story-content">
-    <h2>Rooted in Passion</h2>
-    <p>At Sends Coffee, we believe that great coffee is more than a morning routine—it’s an experience. We partner directly with dedicated farmers who share our commitment to quality, sustainability, and ethical labor practices.</p>
-    <a href="#features" class="btn">Join the Club</a>
-  </div>
-</section>
+        .product-price {
+            color: #d4a373;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
 
-<footer>
-  <p>&copy; 2023 Sends Coffee. All rights reserved. (Local Preview Environment)</p>
-</footer>
+        .product-info p {
+            color: #a39b93;
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
 
-</body>
-</html>
+        .buy-btn {
+            background-color: transparent;
+            border: 1px solid #d4a373;
+            color: #d4a373;
+            padding: 0.75rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .buy-btn:hover {
+            background-color: #d4a373;
+            color: #12100e;
+        }
+
+        /* Modal / Notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background-color: #d4a373;
+            color: #12100e;
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transform: translateY(150%);
+            transition: transform 0.3s ease;
+            z-index: 1100;
