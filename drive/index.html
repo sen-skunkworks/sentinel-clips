@@ -5,301 +5,114 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Velvet Bean Coffee Co.</title>
 <style>
-  :root {
-    --primary: #2C1D11;
-    --accent: #C88A53;
-    --light: #FBF9F5;
-    --cream: #F2E8DC;
-    --text: #3D332A;
-    --text-light: #7A6E63;
-  }
+:root{--p:#3b2219;--a:#c88a53;--l:#f9f6f0;--d:#1e120c}
+*{box-sizing:border-box;margin:0;padding:0;font-family:sans-serif}
+body{background:var(--l);color:var(--d);width:100%;overflow-x:hidden}
+header{position:sticky;top:0;background:var(--p);color:var(--l);display:flex;justify-content:space-between;align-items:center;padding:1rem 5%;z-index:100;box-shadow:0 2px 5px rgba(0,0,0,0.2)}
+.logo{font-weight:bold;font-size:1.2rem;letter-spacing:1px;color:var(--a)}
+nav a{color:var(--l);text-decoration:none;margin-left:1.5rem;font-size:0.9rem}
+nav a:hover{color:var(--a)}
+.hero{background:linear-gradient(rgba(30,18,12,0.7),rgba(30,18,12,0.7)),url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="%233b2219" width="100" height="100"/></svg>');background-size:cover;color:var(--l);text-align:center;padding:5rem 1rem;width:100%}
+.hero h1{font-size:2.5rem;margin-bottom:1rem;color:var(--a)}
+.hero p{font-size:1.1rem;max-width:600px;margin:0 auto 2rem;opacity:0.9}
+.btn{background:var(--a);color:var(--d);padding:0.75rem 1.5rem;border:none;border-radius:4px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{opacity:0.9}
+section{padding:4rem 5%;width:100%}
+.sec-title{text-align:center;margin-bottom:3rem;font-size:2rem;color:var(--p)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem}
+.card{background:#fff;padding:2rem;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.05);text-align:center}
+.card h3{margin-bottom:0.5px;color:var(--p)}
+.price{color:var(--a);font-weight:bold;margin-top:1rem;display:block}
+.about{background:#eee5dc;display:flex;flex-wrap:wrap;align-items:center;gap:2rem}
+.about-text{flex:1;min-width:280px}
+.about-img{flex:1;min-width:280px;height:250px;background:var(--a);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--l);font-weight:bold}
+.contact{background:var(--p);color:var(--l);text-align:center}
+.contact .sec-title{color:var(--l)}
+.contact p{margin-bottom:1rem}
+footer{background:var(--d);color:var(--l);text-align:center;padding:2rem;font-size:0.8rem;opacity:0.8}
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);justify-content:center;align-items:center;z-index:200}
+.modal-content{background:var(--l);padding:2rem;border-radius:8px;max-width:400px;width:90%;text-align:center}
+.modal-content h3{color:var(--p);margin-bottom:1rem}
+.modal-content p{margin-bottom:1.5rem}
+</style>
+</head>
+<body>
 
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
+<header>
+  <div class="logo">VELVET BEAN</div>
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#about">Story</a>
+    <a href="#contact">Visit</a>
+  </nav>
+</header>
 
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    color: var(--text);
-    background-color: var(--light);
-    line-height: 1.6;
-    width: 100%;
-    overflow-x: hidden;
-  }
+<section class="hero">
+  <h1>Crafted Coffee, Cozy Moments</h1>
+  <p>Experience ethically sourced beans, masterfully roasted and brewed to absolute perfection in the heart of the city.</p>
+  <button class="btn" onclick="openModal()">Order Ahead</button>
+</section>
 
-  /* Sticky Header */
-  header {
-    position: sticky;
-    top: 0;
-    left: 0;
-    width: 100%;
-    background: rgba(251, 249, 245, 0.95);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--cream);
-    z-index: 1000;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 5%;
-  }
+<section id="menu">
+  <h2 class="sec-title">Our Favorites</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Velvet Latte</h3>
+      <p>Double shot espresso with silky microfoam and our signature house vanilla syrup.</p>
+      <span class="price">$5.25</span>
+    </div>
+    <div class="card">
+      <h3>Cold Brew Nitro</h3>
+      <p>Steeped for 24 hours, infused with nitrogen for a velvety, cascading texture.</p>
+      <span class="price">$4.75</span>
+    </div>
+    <div class="card">
+      <h3>Matcha Silk</h3>
+      <p>Ceremonial grade Uji matcha whisked with oat milk and a touch of honey.</p>
+      <span class="price">$5.50</span>
+    </div>
+  </div>
+</section>
 
-  .logo {
-    font-size: 1.25rem;
-    font-weight: 800;
-    color: var(--primary);
-    text-decoration: none;
-    letter-spacing: -0.5px;
-  }
+<section id="about" class="about">
+  <div class="about-text">
+    <h2 class="sec-title" style="text-align:left;margin-bottom:1rem">Rooted in Quality</h2>
+    <p>Founded in 2021, Velvet Bean started with a simple belief: great coffee brings people together. We partner directly with sustainable farms across South America and Africa to bring you complex, flavorful cups while supporting fair grower communities.</p>
+  </div>
+  <div class="about-img">Freshly Roasted Daily</div>
+</section>
 
-  nav {
-    display: flex;
-    gap: 1.5rem;
-    align-items: center;
-  }
+<section id="contact" class="contact">
+  <h2 class="sec-title">Come Say Hello</h2>
+  <p>124 Brew Street, Downtown Coffee District</p>
+  <p>Open daily: 7:00 AM – 6:00 PM</p>
+  <button class="btn" style="margin-top:1rem" onclick="alert('Thank you for stopping by! See you soon.')">Get Directions</button>
+</section>
 
-  nav a {
-    text-decoration: none;
-    color: var(--text);
-    font-weight: 500;
-    font-size: 0.95rem;
-    transition: color 0.2s;
-  }
+<footer>
+  <p>&copy; Velvet Bean Coffee Co. All rights reserved.</p>
+</footer>
 
-  nav a:hover {
-    color: var(--accent);
-  }
+<div class="modal" id="orderModal">
+  <div class="modal-content">
+    <h3>Quick Order</h3>
+    <p>Online ordering is currently opening soon! Visit our counter for immediate service.</p>
+    <button class="btn" onclick="closeModal()">Got it</button>
+  </div>
+</div>
 
-  .nav-cta {
-    background: var(--primary);
-    color: var(--light);
-    padding: 0.5rem 1rem;
-    border-radius: 4px;
-    font-weight: 600;
-  }
+<script>
+function openModal() {
+  document.getElementById('orderModal').style.display = 'flex';
+}
+function closeModal() {
+  document.getElementById('orderModal').style.display = 'none';
+}
+window.onclick = function(e) {
+  let m = document.getElementById('orderModal');
+  if (e.target == m) { m.style.display = 'none'; }
+}
+</script>
 
-  .nav-cta:hover {
-    background: var(--accent);
-    color: var(--primary);
-  }
-
-  /* Hero Section */
-  .hero {
-    width: 100%;
-    background: var(--primary);
-    color: var(--light);
-    padding: 6rem 5% 5rem 5%;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5rem;
-  }
-
-  .hero h1 {
-    font-size: clamp(2.5rem, 5vw, 4.5rem);
-    line-height: 1.1;
-    font-weight: 800;
-    max-width: 800px;
-    letter-spacing: -1px;
-  }
-
-  .hero h1 span {
-    color: var(--accent);
-  }
-
-  .hero p {
-    font-size: clamp(1rem, 2vw, 1.25rem);
-    color: var(--cream);
-    max-width: 600px;
-    opacity: 0.9;
-  }
-
-  .hero-buttons {
-    display: flex;
-    gap: 1rem;
-    margin-top: 1rem;
-    flex-wrap: wrap;
-  }
-
-  .btn {
-    display: inline-block;
-    padding: 0.8rem 1.75rem;
-    border-radius: 4px;
-    font-weight: 600;
-    text-decoration: none;
-    transition: transform 0.1s, background 0.2s;
-    cursor: pointer;
-    border: none;
-    font-size: 1rem;
-  }
-
-  .btn:active {
-    transform: scale(0.98);
-  }
-
-  .btn-primary {
-    background: var(--accent);
-    color: var(--primary);
-  }
-
-  .btn-primary:hover {
-    background: #d49863;
-  }
-
-  .btn-outline {
-    background: transparent;
-    color: var(--light);
-    border: 1px solid rgba(255, 255, 255, 0.3);
-  }
-
-  .btn-outline:hover {
-    border-color: var(--light);
-  }
-
-  /* Section Base */
-  section {
-    width: 100%;
-    padding: 5rem 5%;
-  }
-
-  .section-title {
-    font-size: clamp(2rem, 3vw, 2.5rem);
-    color: var(--primary);
-    font-weight: 800;
-    margin-bottom: 1rem;
-    letter-spacing: -0.5px;
-  }
-
-  .section-subtitle {
-    color: var(--text-light);
-    font-size: 1.1rem;
-    margin-bottom: 3rem;
-    max-width: 600px;
-  }
-
-  /* Menu / Features */
-  .menu-section {
-    background: var(--light);
-  }
-
-  .menu-tabs {
-    display: flex;
-    gap: 1rem;
-    margin-bottom: 2rem;
-    border-bottom: 1px solid var(--cream);
-    padding-bottom: 1rem;
-  }
-
-  .tab-btn {
-    background: none;
-    border: none;
-    font-size: 1.1rem;
-    font-weight: 600;
-    color: var(--text-light);
-    cursor: pointer;
-    padding: 0.5rem 1rem;
-    border-radius: 4px;
-    transition: all 0.2s;
-  }
-
-  .tab-btn.active {
-    background: var(--cream);
-    color: var(--primary);
-  }
-
-  .menu-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 2rem;
-  }
-
-  .menu-item {
-    background: white;
-    padding: 2rem;
-    border-radius: 8px;
-    border: 1px solid var(--cream);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    transition: transform 0.2s;
-  }
-
-  .menu-item:hover {
-    transform: translateY(-4px);
-  }
-
-  .menu-item-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    margin-bottom: 0.75rem;
-  }
-
-  .menu-item h3 {
-    font-size: 1.25rem;
-    color: var(--primary);
-  }
-
-  .menu-item .price {
-    font-weight: 700;
-    color: var(--accent);
-    font-size: 1.1rem;
-  }
-
-  .menu-item p {
-    color: var(--text-light);
-    font-size: 0.95rem;
-  }
-
-  /* Story / About */
-  .story-section {
-    background: var(--cream);
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 4rem;
-    align-items: center;
-  }
-
-  .story-content h2 {
-    font-size: clamp(2rem, 3vw, 2.5rem);
-    color: var(--primary);
-    font-weight: 800;
-    margin-bottom: 1.5rem;
-  }
-
-  .story-content p {
-    color: var(--text);
-    margin-bottom: 1rem;
-    font-size: 1.05rem;
-  }
-
-  .story-stats {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 2rem;
-    margin-top: 2rem;
-  }
-
-  .stat-box h3 {
-    font-size: 2.5rem;
-    color: var(--accent);
-    font-weight: 800;
-    line-height: 1;
-    margin-bottom: 0.25rem;
-  }
-
-  .stat-box p {
-    color: var(--text-light);
-    font-size: 0.9rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-  }
-
-  .story-visual {
-    background: var(--primary);
-    color: var(--light);
-    padding: 3rem;
-    border-radius: 12px;
-    box-shadow: 0 20px 40px rgba(44, 29
+</body>
+</html>
